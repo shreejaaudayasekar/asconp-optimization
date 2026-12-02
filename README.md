@@ -9,7 +9,6 @@ SystemVerilog implementation and verification of an optimized ASCON 320-bit perm
 
 ## Verification & Environment Status
 - **Functional Simulation:** Verified in **Icarus Verilog 12.0** across **1,011,000** simulation ticks (`1ps` timescale).
-- **Synthesis & Remote Desktop Status:** `dc_shell` / `genus` were not available on `linux.ece.ufl.edu` or `ece-lnx-07`, and RealVNC `:42` encountered authentication / security-failure blocks, so post-synthesis power and $F_{\max}$ results could not be extracted.
 
 ## Repository Files
 - `asconp_optimized.sv` — Optimized ASCON 320-bit permutation core (`asconp`)
